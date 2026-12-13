@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+debug.log
+test/test_times.csv
+*.gpkg-shm
+*.gpkg-wal
+test/output/
+test/data/licensed/
+theory/
+tools/
+*:Zone.Identifier
+.claude/
+test/

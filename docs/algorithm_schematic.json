@@ -1,0 +1,690 @@
+{
+ "format": "pyGameCad",
+ "version": 1,
+ "layers": {
+  "0": {
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "M4": 1000,
+   "power": 80,
+   "feedRate": 1000
+  }
+ },
+ "data": {
+  "0": {
+   "line": [],
+   "circle": [],
+   "bezier": [],
+   "arc": [],
+   "rectangle": [],
+   "roundrect": [],
+   "superellipse": [],
+   "path": [],
+   "particles": [
+    {
+     "box": [
+      -428.0,
+      -68.0,
+      3418.0,
+      2164.0
+     ],
+     "particles": [
+      [
+       784.0,
+       52.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "GraphVDAnalytica\nQGIS Processing Toolbox, one run of the algorithm",
+        "frame": "superellipse",
+        "height": 50,
+        "baseSize": 10
+       }
+      ],
+      [
+       42.0,
+       364.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Input street network\nroad centrelines (lines)",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       42.0,
+       676.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Buildings (optional)\npolygons, for graph type buildings\nor hull centre building entrance",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       42.0,
+       1144.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Parameters\nnetwork tolerance, graph type,\nmaximum entrance length,\nradii formulas (analysis and hulls):\nd distance, a turn angle,\nn crossroads passed,\nlimits joined by and / or,\nradius rule, hull centre, formula",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       312.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "1 Remove islands\nroads not joined to the main network",
+        "frame": "roundrect",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       520.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "2 Connect buildings\nentrance line to the nearest road",
+        "frame": "roundrect",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       728.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "3 Crossings\nwhere roads cross or touch",
+        "frame": "roundrect",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       988.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "4 Service area hulls\none per node (or road) and formula,\nsizes go to the nodes\nhull centre: road start / road middle /\nall road vertices / intersections /\nbuilding entrance / graph node",
+        "frame": "roundrect",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       1274.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "5 Graph analysis\ngraph type: segments / streets /\nintersections / buildings / roads\nwhole network, then one round\nper radii formula,\ncounted on: cheapest route / along the\nroute",
+        "frame": "roundrect",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       1534.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "6 Formula\nss_ functions on every node",
+        "frame": "roundrect",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       286.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Removed islands (roads not connected to the main network)\ncomponent_id, component_size",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       663.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Output intersection points layer\nfida, fidb, angle",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       884.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Output hulls layer\nnode_fid, road_fid, run, formula,\narea, perimeter",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       1079.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Hull origins\nnode_fid, road_fid;\nwhere each service area starts",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       1391.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Graph analysis nodes\npoints, one per node of the graph type\nall (networkx): degree, closeness, eigenvector,\ntd_rn, nc_rn, entropy_rn, ch_rn, weak_point,\nneighbourhood, square_clustering\nsegments, streets, buildings: nc, atd, mtd,\nttd, ach, nach, nain per formula rn, r400 ...\nintersections: nc, ttd, mtd, ch per formula\nall: hull area, perimeter per formula\n(formula)",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       1651.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Graph analysis links\nlines: the streets, or made between two nodes;\nbuildings: with the measures of the nearest building",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       1736.0,
+       1807.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Graph analysis buildings (graph type buildings only)\npolygons, their attributes and the measures",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       784.0,
+       1976.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Graph analysis street network (not for graph type buildings)\nlines, the attributes of their road and the measures;\nintersections: each street cut in two, a half per intersection",
+        "frame": "rectangle",
+        "height": 40,
+        "baseSize": 10
+       }
+      ],
+      [
+       2520.0,
+       962.0,
+       10,
+       100,
+       0,
+       0,
+       "",
+       [
+        0,
+        0,
+        255
+       ],
+       0.9,
+       {
+        "text": "Used in QGIS\nthematic maps, field calculator\nwith ss_ functions (integration,\nNACH, NAIN, entropy), models",
+        "frame": "superellipse",
+        "height": 40,
+        "baseSize": 10
+       }
+      ]
+     ],
+     "springs": [
+      [
+       1,
+       4,
+       743.8198706676234,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       2,
+       5,
+       758.2216034906945,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       3,
+       7,
+       758.2216034906945,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       3,
+       8,
+       753.3020642478023,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       3,
+       9,
+       838.2505592005292,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       4,
+       5,
+       208.0,
+       0.5,
+       false,
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       5,
+       6,
+       208.0,
+       0.5,
+       false,
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       6,
+       7,
+       260.0,
+       0.5,
+       false,
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       7,
+       8,
+       286.0,
+       0.5,
+       false,
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       8,
+       9,
+       260.0,
+       0.5,
+       false,
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       4,
+       10,
+       952.3549758362162,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       6,
+       11,
+       954.2164324722144,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       7,
+       12,
+       957.6638241053068,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       7,
+       13,
+       956.339374908301,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       8,
+       14,
+       959.1626556533569,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       9,
+       14,
+       962.6801130178186,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       9,
+       15,
+       959.1626556533569,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       9,
+       16,
+       990.3701328291357,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       9,
+       17,
+       442.0,
+       0.5,
+       false,
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ],
+      [
+       14,
+       18,
+       893.6984950194333,
+       0.5,
+       "z",
+       {
+        "start": "none",
+        "end": "arrow",
+        "size": 24
+       }
+      ]
+     ],
+     "settings": {
+      "gravity": 0.0,
+      "size": 10,
+      "mass": 100,
+      "strength": 0.5,
+      "collisions": false,
+      "attraction": false,
+      "airDrag": true
+     }
+    }
+   ]
+  }
+ }
+}

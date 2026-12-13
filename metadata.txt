@@ -1,0 +1,17 @@
+[general]
+name=GraphVDAnalytica
+description=GraphVDAnalytica
+about=GraphVDAnalytica
+version=0.1
+qgisMinimumVersion=3.0
+author=Marius Ivaskevicius
+email=frontonas@gmail.com
+category=Analysis
+tags=python
+hasProcessingProvider=yes
+experimental=True
+deprecated=False
+server=False
+homepage=
+tracker=
+repository=
