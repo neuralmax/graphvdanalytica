@@ -644,7 +644,8 @@ def _moves_with_costs(graph, limits, matrices):
 	key = tuple(limits)
 	if key not in kept:
 		first = matrices[0]
-		assert all(np.array_equal(first.indptr, m.indptr) and np.array_equal(first.indices, m.indices) for m in matrices)
+		if not all(np.array_equal(first.indptr, m.indptr) and np.array_equal(first.indices, m.indices) for m in matrices):
+			raise ValueError('The costs of the limits belong to different links')
 		steps = list(zip(first.indices.tolist(), zip(*(_cost_list(matrix) for matrix in matrices))))
 		kept[key] = [steps[a:b] for a, b in zip(first.indptr[:-1].tolist(), first.indptr[1:].tolist())]
 	return kept[key]
@@ -660,7 +661,8 @@ def _route_moves(graph, limits):
 		moves = _moves_with_costs(graph, [limits] if one else limits, [graph.costs(limit) for limit in ([limits] if one else limits)])
 		angular = graph.angular
 		turns, start = _cost_list(angular), angular.indptr.tolist()
-		assert [following for out in moves for following, _ in out] == angular.indices.tolist()
+		if [following for out in moves for following, _ in out] != angular.indices.tolist():
+			raise ValueError('The turns and the costs of the limits belong to different links')
 		kept[key] = [[(following, turns[start[node] + i], costs[0] if one else costs)
 			for i, (following, costs) in enumerate(out)] for node, out in enumerate(moves)]
 	return kept[key]

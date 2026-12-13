@@ -6,7 +6,7 @@ about=Analyses a street network (line layer) as a graph: how deep, how integrate
 	The algorithm is in the Processing Toolbox, its functions are in the expression builder.
 	Needs the Python packages networkx, numpy and scipy in the Python of QGIS. networkx often has to be installed separately, see README.md.
 	Developed and tested with QGIS 3.22.
-version=0.1
+version=0.1.1
 qgisMinimumVersion=3.22
 author=Marius Ivaskevicius
 email=frontonas@gmail.com
