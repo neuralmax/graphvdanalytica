@@ -12,8 +12,9 @@ Developed and tested with QGIS 3.22 on Linux. The plugin is experimental.
    - Windows: open *OSGeo4W Shell* from the Start menu and run `python3 -m pip install networkx scipy`
    - Ubuntu 22.04: `sudo apt install python3-scipy python3-pip`, then `python3 -m pip install --user networkx` (the packaged networkx 2.4 is too old)
    - newer Debian and Ubuntu: `sudo apt install python3-networkx python3-scipy`
-2. In QGIS open *Plugins > Manage and Install Plugins > Install from ZIP* and choose the plugin's zip file. Or put this folder, named `graphvdanalytica`, in `python/plugins` of your QGIS profile (*Settings > User Profiles > Open Active Profile Folder*) and restart QGIS.
-3. Tick *GraphVDAnalytica* under *Installed*.
+2. Download `graphvdanalytica-<version>.zip` from the [releases page](https://github.com/neuralmax/graphvdanalytica/releases). Do not use *Code > Download ZIP* or *Source code (zip)*: their folder has another name, and the plugin does not work under it.
+3. In QGIS open *Plugins > Manage and Install Plugins > Install from ZIP* and choose the downloaded file.
+4. Tick *GraphVDAnalytica* under *Installed*.
 
 The algorithm is in the *Processing Toolbox*, under *GraphVDAnalytica*. It was tested with networkx 3.4.2, numpy 1.24.3 and scipy 1.8.0; much older versions of networkx lack functions it uses.
 
