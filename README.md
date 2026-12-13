@@ -4,6 +4,21 @@ A QGIS plugin: graph analysis of street networks, in the Processing Toolbox.
 
 Guide with a worked example: [docs/documentation.md](docs/documentation.md).
 
+## Installing
+
+Developed and tested with QGIS 3.22 on Linux. The plugin is experimental.
+
+1. Install the Python packages it needs, `networkx`, `numpy` and `scipy`, in the Python of QGIS:
+   - Windows: open *OSGeo4W Shell* from the Start menu and run `python3 -m pip install networkx scipy`
+   - Ubuntu 22.04: `sudo apt install python3-scipy python3-pip`, then `python3 -m pip install --user networkx` (the packaged networkx 2.4 is too old)
+   - newer Debian and Ubuntu: `sudo apt install python3-networkx python3-scipy`
+2. In QGIS open *Plugins > Manage and Install Plugins > Install from ZIP* and choose the plugin's zip file. Or put this folder, named `graphvdanalytica`, in `python/plugins` of your QGIS profile (*Settings > User Profiles > Open Active Profile Folder*) and restart QGIS.
+3. Tick *GraphVDAnalytica* under *Installed*.
+
+The algorithm is in the *Processing Toolbox*, under *GraphVDAnalytica*. It was tested with networkx 3.4.2, numpy 1.24.3 and scipy 1.8.0; much older versions of networkx lack functions it uses.
+
+## What it does
+
 ![One run of the algorithm: street network, buildings and parameters, the steps, and the output layers](docs/algorithm_schematic.png)
 
 **GraphVDAnalytica** analyses a road network (line layer) as a graph: how deep, how integrated and how much through-movement each part of the network has. You choose what the parts are: segments, streets, intersections, buildings or whole roads. The measures follow space syntax theory and agree with depthmapX 0.9.1 and Space Syntax OpenMapping on test networks.
@@ -104,3 +119,7 @@ The input attributes, plus (measures of the whole network only, besides the hull
 The Formula is worked out for every node of the graph, from its fields, and written to the *Formula result field*. The list offers the standard formulas that fit the graph type (not the angular ones for roads): Mean depth, Relative asymmetry (RA), Real relative asymmetry (RRA), Integration, Normalised choice, Angular mean depth, Angular integration, Normalised angular choice; then the fields. Picking a formula fills in its expression, which can be edited, and names the result field after it. A formula that needs a field the graph type does not have stops the run before anything is calculated.
 
 The functions in the **GraphVDAnalytica group** of every expression builder (Formula, field calculator) turn the fields into indicators, e.g. ss_integration(ss_mean_depth(ss_total_depth(), ss_node_count()), ss_node_count()), ss_nach(ach, atd), ss_nain(nc, atd), ss_entropy(). Each function's help is shown in the expression builder.
+
+## Licence
+
+Copyright (C) 2026 Marius Ivaskevicius. GNU General Public License, version 2 or later: see [LICENSE](LICENSE).

@@ -1,13 +1,17 @@
 [general]
 name=GraphVDAnalytica
-description=GraphVDAnalytica
-about=GraphVDAnalytica
+description=GraphVDAnalytica: space syntax and graph analysis of street networks
+about=Analyses a street network (line layer) as a graph: how deep, how integrated and how much through-movement each part of it has. The parts are segments, streets, intersections, buildings or whole roads.
+	Measures: integration, choice, NACH, NAIN, depth, closeness, eigenvector centrality, entropy, weak points, neighbourhoods, square clustering, and the area reached from every node (service area hulls). Radii are formulas of distance, turn angle and crossroads passed. The results can be combined with your own expressions.
+	The algorithm is in the Processing Toolbox, its functions are in the expression builder.
+	Needs the Python packages networkx, numpy and scipy in the Python of QGIS. networkx often has to be installed separately, see README.md.
+	Developed and tested with QGIS 3.22.
 version=0.1
-qgisMinimumVersion=3.0
+qgisMinimumVersion=3.22
 author=Marius Ivaskevicius
 email=frontonas@gmail.com
 category=Analysis
-tags=python
+tags=space syntax, street network, graph, network analysis, integration, choice, centrality, betweenness, service area, processing
 hasProcessingProvider=yes
 experimental=True
 deprecated=False

@@ -27,7 +27,7 @@ Only the shape of the network counts. The plugin knows nothing about traffic, sh
 ## Installing
 
 1. Put the folder `graphvdanalytica` in the `python/plugins` folder of your QGIS profile. To find it: *Settings > User Profiles > Open Active Profile Folder*.
-2. The plugin needs the Python packages `networkx`, `numpy` and `scipy` in the Python of QGIS.
+2. The plugin needs the Python packages `networkx`, `numpy` and `scipy` in the Python of QGIS: see [how to install them](../README.md#installing).
 3. Restart QGIS, open *Plugins > Manage and Install Plugins* and tick *GraphVDAnalytica*. If it is not in the list, allow experimental plugins in the *Settings* of that window.
 4. The algorithm is in the *Processing Toolbox*, under *GraphVDAnalytica*. Its functions are in the expression builder, in the group *GraphVDAnalytica*.
 
