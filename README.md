@@ -121,9 +121,11 @@ The Formula is worked out for every node of the graph, from its fields, and writ
 
 The functions in the **GraphVDAnalytica group** of every expression builder (Formula, field calculator) turn the fields into indicators, e.g. ss_integration(ss_mean_depth(ss_total_depth(), ss_node_count()), ss_node_count()), ss_nach(ach, atd), ss_nain(nc, atd), ss_entropy(). Each function's help is shown in the expression builder.
 
-## Licence
+## Affiliation
 
 The presented plugin was conducted as part of the project Creative Interdisciplinary New European Bauhaus – NEB Research Centre. This project has received funding from the Research Council of Lithuania (LMTLT), agreement No: S-A-UEI-23-3.
+
+## Licence
 
 Copyright (C) 2026 Marius Ivaskevicius. GNU General Public License, version 2 or later: see [LICENSE](LICENSE).
 
