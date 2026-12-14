@@ -123,4 +123,7 @@ The functions in the **GraphVDAnalytica group** of every expression builder (For
 
 ## Licence
 
+The presented plugin was conducted as part of the project Creative Interdisciplinary New European Bauhaus – NEB Research Centre. This project has received funding from the Research Council of Lithuania (LMTLT), agreement No: S-A-UEI-23-3.
+
 Copyright (C) 2026 Marius Ivaskevicius. GNU General Public License, version 2 or later: see [LICENSE](LICENSE).
+
